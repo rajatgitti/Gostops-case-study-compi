@@ -1,0 +1,2 @@
+{ "name": "kasol-plus-deck-build", "private": true, "description": "Build scripts for the goSTOPS Kasol PLUS case deck",
+  "dependencies": { "pptxgenjs": "*", "sharp": "*", "react": "*", "react-dom": "*", "react-icons": "*" } }

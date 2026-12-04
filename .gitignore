@@ -1,0 +1,5 @@
+node_modules/
+build/out/
+build/bg*.png
+__pycache__/
+.DS_Store

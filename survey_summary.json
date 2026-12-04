@@ -1,0 +1,50 @@
+{
+ "n": 7,
+ "nFull": 6,
+ "heard": 3,
+ "stayed": 1,
+ "ig": 6,
+ "mmt": 6,
+ "barriers": {
+  "reviews": 5,
+  "hotels": 4,
+  "price": 3,
+  "location": 2,
+  "dates": 2
+ },
+ "win": {
+  "pricing": 5,
+  "food": 5,
+  "safe": 4,
+  "balcony": 4
+ },
+ "dist": {
+  "quiet": 2,
+  "transport": 2,
+  "walk": 2
+ },
+ "price": {
+  "cheaper": 3,
+  "comfort": 3,
+  "dorm600_1000": 3
+ },
+ "dontknow": 2,
+ "avgInterest": 3.0,
+ "maxInterest": 4,
+ "extra": {
+  "ballpool": 5,
+  "boardgames": 3,
+  "cowork": 5,
+  "breakfast": 5,
+  "treks": 4,
+  "cleanVI": 6,
+  "safetyVI": 6,
+  "sameQuality": 4,
+  "flex": 4,
+  "online": 4,
+  "events": 1,
+  "midDorm": 4,
+  "privRoom": 2,
+  "trustBrand": 3
+ }
+}
